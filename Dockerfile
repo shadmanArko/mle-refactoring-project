@@ -7,7 +7,7 @@
 # Base images are pinned by digest so builds are reproducible; Dependabot proposes
 # updates. Build:  docker build --build-arg GIT_SHA=$(git rev-parse HEAD) -t kc-house .
 
-FROM ghcr.io/astral-sh/uv:0.13.6@sha256:af22a52f5eafef3d78e551599d405c02df61919d18028f0cea8eda93bc9986d0 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.16@sha256:492bbd8e3e2c99944a4c1d7b27710e89394d969552b744997797029223094c09 AS uv
 
 FROM python:3.13.17-slim-bookworm@sha256:e32be0e55814a08977501ca863271d9bd02443710db8f2afaf8372e2c4508530 AS builder
 COPY --from=uv /uv /uvx /bin/
